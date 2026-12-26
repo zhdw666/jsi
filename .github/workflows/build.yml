@@ -18,7 +18,8 @@ jobs:
 
       - name: 拉取依赖 (imgui + zygisk.hpp)
         run: |
-          mkdir -p third_party
+         mkdir -p third_party
+          rm -rf third_party/imgui
           git clone --depth 1 --branch v1.90.9 https://github.com/ocornut/imgui.git third_party/imgui
           curl -fsSL -o third_party/zygisk.hpp \
             https://raw.githubusercontent.com/Perfare/Zygisk-Il2CppDumper/master/module/src/main/cpp/zygisk.hpp
